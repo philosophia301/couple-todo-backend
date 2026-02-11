@@ -22,8 +22,6 @@ COPY --from=build /app/dist ./dist
 
 RUN mkdir -p data
 
-VOLUME ["/app/data"]
-
 EXPOSE 3001
 
 CMD ["node", "dist/index.js"]
